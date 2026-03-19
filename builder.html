@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Build Your Plan</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<h1>Customize Your Property Care Plan</h1>
+
+<label>Home Size</label>
+
+<select id="homeSize">
+
+<option value="1">Small</option>
+<option value="1.2">Medium</option>
+<option value="1.5">Large</option>
+<option value="2">Estate</option>
+
+</select>
+
+<label>Property Size</label>
+
+<select id="lotSize">
+
+<option value="1">Town Lot</option>
+<option value="1.2">Standard</option>
+<option value="1.5">Large Lot</option>
+<option value="2">Estate Lot</option>
+
+</select>
+
+<h2>Select Services</h2>
+
+<div id="serviceList"></div>
+
+<label>Plan Type</label>
+
+<select id="planType">
+
+<option value="one">One Time</option>
+<option value="sub">Subscription</option>
+
+</select>
+
+<button onclick="calculate()">Calculate</button>
+
+<h2 id="summary"></h2>
+
+<script src="services.js"></script>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>

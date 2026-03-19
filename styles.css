@@ -1,0 +1,32 @@
+body{
+
+font-family:Arial;
+background:#f4f4f4;
+padding:40px;
+text-align:center;
+
+}
+
+.hero{
+
+margin-top:40px;
+
+}
+
+.btn{
+
+background:#2e7d32;
+color:white;
+padding:15px 25px;
+text-decoration:none;
+
+}
+
+button{
+
+background:#2e7d32;
+color:white;
+padding:12px 20px;
+border:none;
+
+}

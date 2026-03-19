@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Book Service</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1>Book A Service</h1>
+
+<form id="bookingForm">
+
+<input placeholder="Name" required>
+
+<br><br>
+
+<input placeholder="Address" required>
+
+<br><br>
+
+<input placeholder="Phone" required>
+
+<br><br>
+
+<select>
+
+<option>Lawn Maintenance</option>
+<option>Pressure Washing</option>
+<option>Gutter Cleaning</option>
+<option>Yard Cleanup</option>
+
+</select>
+
+<br><br>
+
+<button type="submit">Submit Booking</button>
+
+</form>
+
+<p id="message"></p>
+
+<script>
+
+document.getElementById("bookingForm").addEventListener("submit",function(e){
+
+e.preventDefault()
+
+document.getElementById("message").innerText="Booking submitted. We will contact you."
+
+})
+
+</script>
+
+</body>
+
+</html>

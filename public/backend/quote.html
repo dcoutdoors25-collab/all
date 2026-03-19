@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Instant Property Quote</title>
+
+</head>
+
+<body>
+
+<h1>Get Instant Quote</h1>
+
+<input id="address" placeholder="Enter your address">
+
+<br><br>
+
+<button onclick="quote()">Get Estimate</button>
+
+<h2 id="price"></h2>
+
+<script>
+
+function quote(){
+
+let base = 200
+
+let randomLotFactor = Math.random()*2
+
+let price = base + randomLotFactor*150
+
+document.getElementById("price").innerText =
+
+"Estimated Service Price: $" + price.toFixed(0)
+
+}
+
+</script>
+
+</body>
+
+</html>
